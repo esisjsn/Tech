@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Understanding the Cosmos</h1>
+        <p>A visual journey through space and time.</p>
+    </header>
+
+    <main class="content-container">
+        <article class="text-section">
+            <h2>Chapter 1: The Foundations</h2>
+            <p>Welcome to the first lesson. Here is where you can place your primary educational text. Breaking your text into smaller, digestible paragraphs makes it much easier for students to absorb the material.</p>
+            <p>You can use bolding for **key terms** or blockquotes to highlight important rules or formulas.</p>
+        </article>
+
+        <section class="photo-gallery">
+            <h2>Visual References</h2>
+            <div class="grid-container">
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300" alt="Description of photo 1">
+                    <figcaption>Fig 1: Educational diagram.</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="https://via.placeholder.com/400x300" alt="Description of photo 2">
+                    <figcaption>Fig 2: Historical context.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Educational Hub. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
